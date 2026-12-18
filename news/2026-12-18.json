@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-18",
+  "published_at": "2026-12-18T09:04:07Z",
+  "title": "TGA DAEN planned maintenance on 19 December",
+  "summary": "TGA DAEN medical-device searches and reporting may be temporarily unavailable from approximately 06:00 to 15:00 AEDT on Saturday, 19 December 2026.",
+  "updates": [
+    "**TGA DAEN:** Temporary planned maintenance on 19 December 2026, approximately 06:00–15:00 AEDT. Searches may be unavailable or incomplete during that period; normal access is expected afterward."
+  ],
+  "no_major_changes": "FDA MAUDE, FDA recalls and safety communications, BfArM, Swissmedic, MHRA, TGA DRAC, Health Canada incidents and recalls, PMDA, AEMPS, ANSM, and NMPA English showed no meaningful setup or access changes.",
+  "sources_checked": [
+    "fda_maude",
+    "fda_recall",
+    "fda_cdrh_recall",
+    "fda_safety_communications",
+    "bfarm",
+    "swissmedic",
+    "mhra",
+    "tga_daen",
+    "tga_drac",
+    "canada_dhpr",
+    "canada_recall",
+    "pmda",
+    "aemps",
+    "ansm",
+    "nmpa"
+  ]
+}
